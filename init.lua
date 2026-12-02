@@ -50,9 +50,6 @@ vim.keymap.set("n", "<C-up>", "kzz")
 -- keymap to exit terminal mode
 vim.keymap.set('t', '<esc><esc>', [[<C-\><C-n>]], { desc = 'Exit terminal mode' })
 
---keymap to do nothing when pressing - in normal mode
-vim.keymap.set('n', '-', '<Nop>', { desc = 'do nothing for -' })
-
 -- keymap to toggle height of the current window between max and min
 local last_height = nil
 local function toggle_min_height()
